@@ -1,0 +1,39 @@
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# --- Build Outputs & Caches ---
+*.apk
+*.aar
+*.aab
+*.dex
+*.class
+**/build/
+.gradle/
+build/
+
+# --- Local Configuration (Sangat Krusial!) ---
+# Berisi path Android SDK lokal
+local.properties
+
+# --- IDE Settings (Android Studio / IntelliJ) ---
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+
+# Pengecualian jika ingin menyamakan style coding IDE (Opsional)
+!.idea/codeStyles/
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+
+# --- Log Files ---
+*.log
+captures/
