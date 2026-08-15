@@ -2,6 +2,10 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.hilt)
+    alias(libs.plugins.googleServices)
 }
 
 android {
@@ -56,4 +60,43 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
+
+    // Networking
+    implementation(libs.retrofit)
+    implementation(libs.retrofit.converter.moshi)
+    implementation(libs.moshi.kotlin)
+    implementation(libs.okhttp)
+    implementation(libs.okhttp.logging.interceptor)
+
+    // Async
+    implementation(libs.kotlinx.coroutines.android)
+
+    // Navigation & State
+    implementation(libs.navigation.compose)
+    implementation(libs.lifecycle.viewmodel.compose)
+
+    // Gambar
+    implementation(libs.coil.compose)
+
+    // Simpen Token
+    implementation(libs.datastore.preferences)
+
+    // Lokasi (GPS)
+    implementation(libs.play.services.location)
+
+    // QR Code
+    implementation(libs.zxing.android.embedded)
+    implementation(libs.zxing.core)
+
+    // Permission
+    implementation(libs.accompanist.permissions)
+
+    // Push Notification (Firebase)
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.messaging)
+
+    // DI - Hilt
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.compiler)
+    implementation(libs.hilt.navigation.compose)
 }
