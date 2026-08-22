@@ -11,7 +11,6 @@ class LoginUseCase @Inject constructor(
         if (username.isBlank() || pass.isBlank()) {
             return ApiResult.Error("Username dan password harus diisi")
         }
-
         return repository.login(username, pass)
     }
 }
